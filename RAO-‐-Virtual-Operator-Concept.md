@@ -37,7 +37,7 @@ The optimization process is structured into preventive, automaton, and curative 
 CASTOR's search-tree algorithm iteratively evaluates non-linear remedial actions, performing sensitivity analyses at each decision node to identify the impact of possible changes. Linear remedial actions (like transformer taps, HVDC settings, and generator adjustments) are then optimized using linear programming techniques informed by these sensitivity factors. The linear solver aims to find an optimal combination of these actions efficiently, balancing network security improvement with operational constraints and economic factors. The correlation between different steps within RAO can be seen below.
 
 <img width="1058" height="595" alt="image" src="https://github.com/user-attachments/assets/46cceca5-56b7-49cb-b99d-bf7b53405eb7" />
-_source: [Powsybl OpenRAO documentation on Multi-Step Optimisation](https://powsybl.readthedocs.io/projects/openrao/en/stable/algorithms/castor/rao-steps.html)_
+source: [Powsybl OpenRAO documentation on Multi-Step Optimisation](https://powsybl.readthedocs.io/projects/openrao/en/stable/algorithms/castor/rao-steps.html)
 
 The optimization approach and computational complexity can be tuned using configurable parameters such as maximum search depth, sensitivity thresholds, solver accuracy, objective improvement criteria, and cost settings. This flexibility allows operators to tailor the optimization process, ensuring an effective balance between performance, security, and computational efficiency.
 
