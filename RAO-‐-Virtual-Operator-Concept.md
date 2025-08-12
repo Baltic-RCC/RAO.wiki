@@ -38,6 +38,7 @@ CASTOR's search-tree algorithm iteratively evaluates non-linear remedial actions
 
 <img width="1058" height="595" alt="image" src="https://github.com/user-attachments/assets/46cceca5-56b7-49cb-b99d-bf7b53405eb7" />
 source: [Powsybl OpenRAO documentation on Multi-Step Optimisation](https://powsybl.readthedocs.io/projects/openrao/en/stable/algorithms/castor/rao-steps.html)
+[Powsybl OpenRAO documentation on Multi-Step Optimisation][(https://powsybl.readthedocs.io/projects/openrao/en/stable/parameters/implementation-specific-parameters.html](https://powsybl.readthedocs.io/projects/openrao/en/stable/algorithms/castor/rao-steps.html))
 
 The optimization approach and computational complexity can be tuned using configurable parameters such as maximum search depth, sensitivity thresholds, solver accuracy, objective improvement criteria, and cost settings. This flexibility allows operators to tailor the optimization process, ensuring an effective balance between performance, security, and computational efficiency.
 
